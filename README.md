@@ -945,7 +945,7 @@ run attached, so that anyone can check the number against the log that produced 
 
 ## License
 
-MIT License, see [LICENSE](LICENSE).
+Private research and training project. The project is available under the [MIT License](LICENSE).
 
 ## Acknowledgments
 
